@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIMINAL: a multiplayer VR game for Meta Quest</title>
+<meta name="description" content="Swing, climb and tag through a sleep lab where the dreams are leaking out. Six game modes, the Backrooms, and a crystal mine. Early access on Meta Quest.">
+<meta property="og:title" content="LIMINAL">
+<meta property="og:description" content="Swing, climb and tag through a sleep lab where the dreams are leaking out. Early access on Meta Quest.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --bg: #0d0a16; --panel: #17121f; --line: #2a2238; --text: #ece7f6; --muted: #a9a0bf; --violet: #c9a6ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .hero { display: block; width: 100%; aspect-ratio: 10 / 3; object-fit: cover; }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 20px 72px; }
+  h1 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  h2 { font-size: 1.15rem; letter-spacing: .12em; text-transform: uppercase; color: var(--violet); margin: 48px 0 14px; }
+  .tagline { font-size: 1.35rem; margin: 8px 0 6px; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  .pill { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; color: var(--muted); font-size: .85rem; margin: 0 6px 6px 0; }
+  video { width: 100%; border-radius: 10px; border: 1px solid var(--line); background: #000; }
+  .modes { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 12px; }
+  .mode { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .mode b { display: block; letter-spacing: .06em; }
+  .mode span { color: var(--muted); font-size: .95rem; }
+  .shots { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 10px; }
+  .shots img { width: 100%; border-radius: 8px; border: 1px solid var(--line); display: block; }
+  ul { padding-left: 20px; } li { margin: 4px 0; }
+  a { color: var(--violet); }
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px; color: var(--muted); font-size: .92rem; }
+</style>
+</head>
+<body>
+<img class="hero" src="img/hero.jpg" alt="LIMINAL: a test-subject ape with angel wings in front of a giant glowing crystal">
+<main>
+  <h1>LIMINAL</h1>
+  <p class="tagline">Move like an ape. Dream like a test subject.</p>
+  <p class="sub">A multiplayer VR game for Meta Quest, in early access.</p>
+  <span class="pill">Meta Quest 2 · Pro · 3 · 3S</span><span class="pill">Multiplayer</span><span class="pill">Arm locomotion</span><span class="pill">Voice chat</span>
+
+  <h2>Trailer</h2>
+  <video controls preload="metadata" poster="img/poster.jpg">
+    <source src="trailer.mp4" type="video/mp4">
+  </video>
+
+  <h2>The game</h2>
+  <p>LIMINAL drops you into the Somnus Institute, a sleep lab where the dreams have started leaking into the building. Swing and climb with your arms, explore its strange halls with friends, and find out what's behind the doors - including the Backrooms, where something hunts you.</p>
+
+  <h2>Pick a game at the Dream Gate</h2>
+  <div class="modes">
+    <div class="mode"><b>SHARD RUSH</b><span>Grab the most dream shards before time runs out.</span></div>
+    <div class="mode"><b>SLEEPWALKERS</b><span>Infection tag. One sleepwalker's touch puts you to sleep too.</span></div>
+    <div class="mode"><b>DREAM RUN</b><span>An obstacle course in the clouds. Climb, balance and bounce to the bell.</span></div>
+    <div class="mode"><b>DREAM HEIST</b><span>Steal shards from the Backrooms while the Beast hunts you.</span></div>
+    <div class="mode"><b>NIGHTMARE</b><span>The lights fail, the Beast is faster, and you only get one life.</span></div>
+    <div class="mode"><b>CRYSTAL MINE</b><span>No rounds, no monsters. Mine glowing crystals in a cave of waterfalls.</span></div>
+  </div>
+
+  <h2>Screenshots</h2>
+  <div class="shots">
+    <img src="img/ss_1_mine.jpg" alt="The Crystal Mine: a huge cave with waterfalls, a lake and glowing crystals" loading="lazy">
+    <img src="img/ss_2_gate.jpg" alt="The Dream Gate, with a portal for each game mode" loading="lazy">
+    <img src="img/ss_3_backrooms.jpg" alt="The Beast in the yellow halls of the Backrooms" loading="lazy">
+    <img src="img/ss_4_pool.jpg" alt="The Poolrooms" loading="lazy">
+    <img src="img/ss_5_mall.jpg" alt="The Sunset Mall" loading="lazy">
+  </div>
+
+  <h2>Play, level up, look the part</h2>
+  <ul>
+    <li>Earn bananas in every game and spend them on cosmetics.</li>
+    <li>Daily and weekly quests, a free daily gift, and Clearance levels with rewards you can't buy.</li>
+    <li>Seasons change the map. Private room codes so you and your friends can play together.</li>
+    <li>Mute or report anyone from the terminal, or from the Meta menu.</li>
+  </ul>
+
+  <footer>
+    <p>Support and account deletion: <a href="mailto:forzacc19@outlook.com">forzacc19@outlook.com</a> · <a href="../">Privacy policy</a></p>
+    <p>LIMINAL is in early access. It changes fast, and your feedback shapes it. © 2026 suusy1480.</p>
+  </footer>
+</main>
+</body>
+</html>
