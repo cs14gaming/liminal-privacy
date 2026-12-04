@@ -1,7 +1,7 @@
 /* LIMINAL Field Guide: every interactive on the page. No libraries. */
 (() => {
 "use strict";
-const DISCORD = "";                       // the server invite (https://discord.gg/...) - empty until the server exists
+const DISCORD = "https://discord.gg/XF7chJSPqY";   // the LIMINAL server's permanent invite
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const NS = "http://www.w3.org/2000/svg";
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
