@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LIMINAL Field Guide</title>
+<meta name="description" content="The unofficial-official LIMINAL field guide: controls, every game mode, the monsters, the Backrooms route, the Crystal Caverns, the Midnight Carnival, every cosmetic and more. With maps, calculators and minigames.">
+<meta property="og:title" content="LIMINAL Field Guide">
+<meta property="og:description" content="Maps, monsters, cosmetics, secrets and minigames for LIMINAL on Meta Quest.">
+<meta property="og:image" content="../home/img/og.jpg">
+<meta name="theme-color" content="#0b0814">
+<link rel="icon" href="../home/img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="guide.css?v=3">
+<script defer src="guide.js?v=3"></script>
+</head>
+<body>
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="LIMINAL Field Guide, back to top"><b>LIMINAL</b><span>FIELD GUIDE</span></a>
+  <nav class="nav" id="nav" aria-label="Guide sections">
+    <a href="#start">Start</a><a href="#map">Map</a><a href="#modes">Modes</a><a href="#monsters">Monsters</a><a href="#backrooms">Backrooms</a>
+    <a href="#caverns">Caverns</a><a href="#carnival">Carnival</a><a href="#cosmetics">Cosmetics</a><a href="#levels">Levels</a><a href="#safety">Safety</a><a href="#faq">FAQ</a>
+  </nav>
+  <div class="top-actions">
+    <button class="btn small" id="searchBtn" aria-label="Search the guide"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="lbl">Search</span> <kbd>/</kbd></button>
+    <a class="btn small discord" data-discord href="#community"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.3 4.4A19.8 19.8 0 0 0 15.4 3l-.6 1.3a18.4 18.4 0 0 0-5.6 0L8.6 3a19.7 19.7 0 0 0-4.9 1.5C.6 9.1-.3 13.6.1 18.1a19.9 19.9 0 0 0 6 3l1.3-2a13 13 0 0 1-2-1l.5-.4a14.2 14.2 0 0 0 12.2 0l.5.4c-.6.4-1.3.7-2 1l1.3 2a19.8 19.8 0 0 0 6-3c.5-5.2-.9-9.7-3.6-13.7ZM8 15.4c-1.2 0-2.2-1.1-2.2-2.4S6.8 10.6 8 10.6s2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Zm8 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4Z"/></svg><span class="lbl">Discord</span></a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <canvas id="dream" aria-hidden="true"></canvas>
+  <div class="hero-in">
+    <div class="eyebrow">Somnus Institute · Subject handbook · Rev 7</div>
+    <h1 class="glitch" data-text="LIMINAL">LIMINAL</h1>
+    <h2>The field guide for test subjects.</h2>
+    <p class="lede">Everything the researchers won't tell you: how to move, every mode at the Dream Gate, what's hunting you in the Backrooms, where the secrets are hidden, and what every cosmetic costs. Spoilers stay blurred until you ask for them.</p>
+    <div class="cta">
+      <a class="btn primary" href="#start">Start here</a>
+      <a class="btn" href="#monsters">Meet the monsters</a>
+      <a class="btn discord" data-discord href="#community">Join the Discord</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b data-count="7">0</b><span>ways to play</span></div>
+      <div class="stat"><b data-count="5">0</b><span>monsters</span></div>
+      <div class="stat"><b data-count="332">0</b><span>crystals to mine</span></div>
+      <div class="stat"><b data-count="10">0</b><span>golden tickets</span></div>
+      <div class="stat"><b data-count="32">0</b><span>cosmetics</span></div>
+    </div>
+  </div>
+</section>
+<div class="ticker" aria-label="Chimp News headlines"><div id="ticker"></div></div>
+
+<main>
+
+<!-- ============================================================ START -->
+<section class="s" id="start" data-title="Getting started">
+  <div class="s-head reveal"><div><div class="num">01 // ORIENTATION</div><h2>Getting started</h2>
+    <p>LIMINAL has no thumbsticks for walking. You move like an ape: plant your hands on the floor or a wall and push. Tap a highlighted part of the controllers to see what it does.</p></div></div>
+  <div class="ctl-wrap reveal">
+    <div class="card">
+      <svg class="ctl-svg" viewBox="0 0 520 300" role="img" aria-label="Meta Quest controllers with clickable hotspots">
+        <defs>
+          <linearGradient id="cg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2b2340"/><stop offset="1" stop-color="#151021"/></linearGradient>
+        </defs>
+        <g transform="translate(40 30)">
+          <path d="M70 10c40-12 90 8 100 50 8 34-6 70-20 98l-40 92c-6 14-34 14-38-2L46 160C30 120 26 30 70 10Z" fill="url(#cg)" stroke="#3d3158" stroke-width="2"/>
+          <ellipse cx="108" cy="56" rx="52" ry="40" fill="none" stroke="#3d3158" stroke-width="10" opacity=".6"/>
+          <circle cx="98" cy="88" r="14" fill="#0d0a16" stroke="#3d3158" stroke-width="2"/>
+          <text x="110" y="292" fill="#a79fbd" font-size="13" text-anchor="middle" font-family="JetBrains Mono">LEFT</text>
+        </g>
+        <g transform="translate(300 30)">
+          <path d="M110 10C70-2 20 18 10 60c-8 34 6 70 20 98l40 92c6 14 34 14 38-2l26-88c16-40 20-130-24-150Z" fill="url(#cg)" stroke="#3d3158" stroke-width="2"/>
+          <ellipse cx="72" cy="56" rx="52" ry="40" fill="none" stroke="#3d3158" stroke-width="10" opacity=".6"/>
+          <circle cx="82" cy="88" r="14" fill="#0d0a16" stroke="#3d3158" stroke-width="2"/>
+          <circle cx="58" cy="120" r="7" fill="#0d0a16" stroke="#3d3158" stroke-width="2"/>
+          <text x="70" y="292" fill="#a79fbd" font-size="13" text-anchor="middle" font-family="JetBrains Mono">RIGHT</text>
+        </g>
+        <g class="hot" data-ctl="arms" tabindex="0" role="button" aria-label="Your arms"><circle class="ring" cx="260" cy="70" r="24"/><circle class="dot" cx="260" cy="70" r="7"/></g>
+        <g class="hot" data-ctl="gripL" tabindex="0" role="button" aria-label="Left grip"><circle class="ring" cx="98" cy="190" r="22"/><circle class="dot" cx="98" cy="190" r="7"/></g>
+        <g class="hot" data-ctl="gripR" tabindex="0" role="button" aria-label="Right grip"><circle class="ring" cx="420" cy="190" r="22"/><circle class="dot" cx="420" cy="190" r="7"/></g>
+        <g class="hot" data-ctl="stick" tabindex="0" role="button" aria-label="Left stick click"><circle class="ring" cx="138" cy="118" r="22"/><circle class="dot" cx="138" cy="118" r="7"/></g>
+        <g class="hot" data-ctl="meta" tabindex="0" role="button" aria-label="Meta button"><circle class="ring" cx="358" cy="150" r="20"/><circle class="dot" cx="358" cy="150" r="7"/></g>
+        <g class="hot" data-ctl="poke" tabindex="0" role="button" aria-label="Fingertip poke"><circle class="ring" cx="380" cy="60" r="22"/><circle class="dot" cx="380" cy="60" r="7"/></g>
+        <g class="hot" data-ctl="watch" tabindex="0" role="button" aria-label="Dream watch"><circle class="ring" cx="60" cy="60" r="22"/><circle class="dot" cx="60" cy="60" r="7"/></g>
+      </svg>
+      <div class="ctl-list" id="ctlList"></div>
+    </div>
+    <div class="card ctl-info" id="ctlInfo" aria-live="polite"></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card reveal" data-search="first steps checklist daily gift">
+      <h3>Your first night: a checklist</h3>
+      <p class="muted" style="margin:0 0 8px;font-size:14px">Ticks are saved on this device.</p>
+      <div class="bar" style="margin:6px 0 10px"><i id="firstBar"></i></div>
+      <div id="firstList"></div>
+    </div>
+    <div class="card reveal" data-search="money bananas moonstones currency daily gift cap">
+      <h3>The two currencies</h3>
+      <ul class="clean ticks">
+        <li><b style="color:var(--gold)">Bananas</b> are earned by playing. The server pays them after every round, from the mine and from the carnival games. It never pays more than 2,500 an hour, so nobody can print them.</li>
+        <li><b style="color:var(--cyan)">Moonstones</b> are the rare currency for the rarest cosmetics. You get 100 free with every daily gift, plus 25 every 5th Clearance level.</li>
+        <li><b>The daily gift</b> is on the terminal's GIFT tab. The first claim is a 1,000-banana welcome gift, then 250 bananas and 100 Moonstones every 20 hours.</li>
+        <li><b>XP</b> raises your <b>Clearance level</b> from 1 to 50. Every level-up pays bananas, and levels 5, 15, 30 and 50 unlock cosmetics you can't buy. See <a href="#levels">Levels</a>.</li>
+      </ul>
+      <div class="callout" style="margin-top:12px">Everything about money runs on the server. Prices, balances and what you own can't be changed from your headset, so trust the numbers you see.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ MAP -->
+<section class="s" id="map" data-title="The Institute map">
+  <div class="s-head reveal"><div><div class="num">02 // THE SOMNUS INSTITUTE</div><h2>The Institute</h2>
+    <p>The lobby is one round hall with six dream wings off a long corridor. The map is drawn from the game's real layout. Tap any room.</p></div></div>
+  <div class="map-wrap reveal">
+    <div class="map"><span class="compass">N →</span><svg id="lobbyMap" role="img" aria-label="Map of the Somnus Institute"></svg>
+      <div class="map-legend"><span>Tap a room</span><span style="color:var(--gold)">● portal</span></div></div>
+    <div class="card info-panel" id="lobbyInfo" aria-live="polite"></div>
+  </div>
+</section>
+
+<!-- ============================================================ MODES -->
+<section class="s" id="modes" data-title="Game modes">
+  <div class="s-head reveal"><div><div class="num">03 // THE DREAM GATE</div><h2>Ways to play</h2>
+    <p>Take the white portal in the terminal room to the Dream Gate: a floating island with a gate for every mode, from one star to nightmare. The carnival has its own arch in the lobby. Every mode is its own queue, so games never mix with the lobby.</p></div></div>
+  <div class="card reveal quiz" id="quiz" data-search="which mode should i play quiz">
+    <h3>Which mode should you play tonight?</h3>
+    <div class="q" data-q="monster"><b>Monsters?</b><div class="seg"><button data-v="no">No thanks</button><button data-v="some">A little scary</button><button data-v="max">Bring it on</button></div></div>
+    <div class="q" data-q="people"><b>Who's playing?</b><div class="seg"><button data-v="solo">Just me</button><button data-v="crew">Me and friends</button></div></div>
+    <div class="q" data-q="mood"><b>Mood?</b><div class="seg"><button data-v="chill">Chill</button><button data-v="win">Win something</button><button data-v="fast">Go fast</button></div></div>
+    <div class="result" id="quizOut">Pick an answer in each row…</div>
+  </div>
+  <div class="grid g3" id="modeGrid" style="margin-top:14px"></div>
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card reveal" data-search="party room code friends private"><h3>Playing with friends</h3>
+      <p class="muted">Type the same room code on the terminal's ROOM tab, then take any gate together: you all land in the same game. Leaving brings everyone back to your private room. When someone in your party takes a gate, everyone else is told where they went.</p></div>
+    <div class="card reveal" data-search="dream watch leave timer points"><h3>The dream watch</h3>
+      <p class="muted">During a game, a little screen floats over your left hand showing the mode, the time left and your points. Poke <b>LEAVE</b> twice with your right finger to go back to the Dream Gate. After a round, cards pop up one by one: bananas, quests done, level-ups and unlocks, each with confetti.</p></div>
+  </div>
+</section>
+
+<!-- ============================================================ MONSTERS -->
+<section class="s" id="monsters" data-title="Monsters">
+  <div class="s-head reveal"><div><div class="num">04 // CONTAINMENT FAILURES</div><h2>The bestiary</h2>
+    <p>Five things hunt in LIMINAL, and each one stays in its own territory. Tap a card to flip it for what it does and how to survive it.</p></div></div>
+  <div class="grid g3" id="beasts"></div>
+</section>
+
+<!-- ============================================================ BACKROOMS -->
+<section class="s" id="backrooms" data-title="The Backrooms">
+  <div class="s-head reveal"><div><div class="num">05 // NOCLIP</div><h2>The Backrooms</h2>
+    <p>Four levels, about twenty minutes from the way in to the EXIT. Each level has its own monster, and getting caught sends you back to the start of that level. Step through the route below.</p></div></div>
+  <div class="steps reveal" id="brSteps" role="tablist"></div>
+  <div class="level reveal" id="brLevel" aria-live="polite"></div>
+  <div class="grid g3" style="margin-top:14px">
+    <div class="card reveal" data-search="escape reward grinner mask bananas xp"><h3>Escape rewards</h3>
+      <ul class="clean ticks"><li>Your first escape ever: the <b>GRINNER MASK</b>.</li><li>Your first escape each day: <b style="color:var(--gold)">400 bananas + 200 XP</b>.</li><li>Quests: ESCAPE THE BACKROOMS (daily) and 3 TIMES THIS WEEK (weekly).</li></ul></div>
+    <div class="card reveal" data-search="escape artists leaderboard time"><h3>Escape Artists</h3>
+      <p class="muted">The ten fastest escapes go up on the board in the lobby, and escaping drops you right in front of it. The server checks your time: anything under 2½ minutes is thrown out.</p></div>
+    <div class="card reveal" data-search="chalk arrows tips"><h3>Tips</h3>
+      <ul class="clean ticks"><li>Chalk arrows on the walls <i>sometimes</i> point the right way.</li><li>Wear the <b>MINER HELMET</b>: its headlamp really works down here.</li><li>The Poolrooms EXIT is reached by swimming under a wall.</li></ul></div>
+  </div>
+</section>
+
+<!-- ============================================================ CAVERNS -->
+<section class="s" id="caverns" data-title="The Crystal Caverns">
+  <div class="s-head reveal"><div><div class="num">06 // THE CRYSTAL CAVERNS</div><h2>The Caverns</h2>
+    <p>The chill mode: no rounds, no monsters, up to ten apes per cave. Nine places joined by tunnels, old mine shafts and flooded passages, 260 m across and 90 m deep. Swing a pickaxe, bag the crystals and pour them into the Crystal Press for bananas.</p></div></div>
+  <div class="map-wrap reveal">
+    <div class="map"><span class="compass">N ↑</span><svg id="caveMap" role="img" aria-label="Top-down map of the Crystal Caverns, coloured by depth"></svg>
+      <div class="map-legend"><span>Colour = depth</span><span style="color:#7be3ff">0 m</span><span style="color:#ff7ba7">-58 m</span><span style="color:#7be3ff">~ flooded</span></div></div>
+    <div class="card info-panel" id="caveInfo" aria-live="polite"></div>
+  </div>
+
+  <div class="card reveal" style="margin-top:14px" data-search="pickaxe crystals hits amethyst aquamarine topaz dreamheart prismatic">
+    <h3>Pick your pickaxe</h3>
+    <p class="muted" style="margin-top:0">Choose one to see how many hits each crystal takes with it. Buy them at the rack in the camp: press the button twice.</p>
+    <div class="pick-row" id="picks"></div>
+    <div style="overflow-x:auto;margin-top:14px"><table class="t" id="gemTable"></table></div>
+  </div>
+
+  <div class="grid g2" style="margin-top:14px">
+    <div class="card reveal calc" data-search="banana calculator mine earnings per minute cap">
+      <h3>Mining calculator</h3>
+      <label>Minutes mining <b id="mineMinL">30</b></label>
+      <input type="range" id="mineMin" min="5" max="120" step="5" value="30">
+      <div class="out" id="mineOut">0</div>
+      <div class="muted" id="mineNote" style="font-size:14px"></div>
+    </div>
+    <div class="card reveal" data-search="backpack satchel explorer expedition diving mask swim">
+      <h3>Gear from the camp</h3>
+      <table class="t">
+        <tr><th>Item</th><th>Holds / does</th><th>Price</th></tr>
+        <tr><td>Satchel</td><td>20 crystals</td><td>free</td></tr>
+        <tr><td>Explorer Pack</td><td>35 crystals</td><td class="mono">900 🍌</td></tr>
+        <tr><td>Expedition Pack</td><td>50 crystals</td><td class="mono">2,800 🍌</td></tr>
+        <tr><td>Diving Mask</td><td>breathe under water forever</td><td class="mono">1,500 🍌</td></tr>
+      </table>
+      <p class="muted" style="font-size:14px">Every pack has a lantern. Without a mask you black out after 5 seconds under water and wake up at the last dry spot. Your watch shows your air.</p>
+    </div>
+  </div>
+
+  <div class="grid g3" style="margin-top:14px">
+    <div class="card reveal" data-search="how to mine bag press grip shoulder"><h3>How to mine</h3>
+      <ol style="padding-left:20px;margin:0" class="muted"><li>Swing your pickaxe at a crystal on the wall.</li><li>GRIP the crystal that drops and let go of it <b>over your shoulder</b>: it goes into your bag.</li><li>Reach over your shoulder and GRIP to take the bag off.</li><li>Turn it <b>upside down over the press hopper</b>. Bananas pop out of the chute.</li></ol></div>
+    <div class="card reveal" data-search="zip line zipline bouncy mushroom caps"><h3>Zip lines &amp; mushrooms</h3>
+      <p class="muted">Grip a zip rope to ride it and let go to fling off. One runs over Crystal Falls to the island. The other drops 50 m down the Great Chasm at up to 13 m/s. All 19 giant mushroom caps in the Glowshroom Forest are bounce pads.</p></div>
+    <div class="card reveal" data-search="waystone travel lava fish bats wildlife"><h3>Getting around</h3>
+      <p class="muted">Every place has a <b>WAYSTONE</b>: touch its crystal to go back to camp. The waystone board in camp takes you to any place you've found. Lava sends you back to the last safe spot. Glowing fish scatter from your hands.</p></div>
+  </div>
+
+  <div class="card reveal spoiler" style="margin-top:14px" data-hidden="1" id="prismBox" data-search="prismatic crystals secret locations crystal crown">
+    <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center">
+      <h3 style="margin:0">The six prismatic crystals <span class="tag gold">SECRET</span></h3>
+      <button class="btn small" data-reveal="prismBox">Reveal</button></div>
+    <div class="sp-body">
+      <p class="muted">Each is worth <b style="color:var(--gold)">25 bananas</b>, needs the Dreamshard pick and takes 10 minutes to grow back. Mining your first earns the <b>CRYSTAL CROWN</b>. They're also marked on the cave map once revealed. Tick them off as you find them.</p>
+      <div class="bar" style="margin:8px 0"><i id="prismBar"></i></div>
+      <div id="prismList"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ CARNIVAL -->
+<section class="s" id="carnival" data-title="The Midnight Carnival">
+  <div class="s-head reveal"><div><div class="num">07 // UPDATE 7</div><h2>The Midnight Carnival</h2>
+    <p>An abandoned carnival at night, 240 m across. Walk through the glowing striped arch in front of the lobby's south window (turn round from where you spawn). No rounds: stay as long as you like. The WAY OUT gate is behind you when you arrive.</p></div></div>
+  <div class="map-wrap reveal">
+    <div class="map"><span class="compass">N ↑</span><svg id="carnMap" role="img" aria-label="Map of the Midnight Carnival"></svg>
+      <div class="map-legend"><span>Tap an attraction</span><span style="color:var(--gold)">● golden ticket (spoiler)</span></div></div>
+    <div class="card info-panel" id="carnInfo" aria-live="polite"></div>
+  </div>
+
+  <h3 style="margin:30px 0 4px" class="reveal">The rides, at their real speed</h3>
+  <p class="muted reveal" style="margin:0 0 14px">Grip a bar, pole, chain or lap bar and the ride carries you. Let go and you keep its speed. Every ride runs on the room's shared clock, so everyone sees the same thing.</p>
+  <div class="rides" id="rides"></div>
+
+  <h3 style="margin:30px 0 4px" class="reveal">Play the midway (browser edition)</h3>
+  <p class="muted reveal" style="margin:0 0 14px">The two games on the midway pay real bananas in the headset, up to 1,200 a day. These are practice versions. Your best scores are saved here.</p>
+  <div class="games">
+    <div class="card reveal" id="moleGame" data-search="bonk-a-mole minigame moles bananas">
+      <div class="game-hud"><span>BONK-A-MOLE</span><span>TIME <b id="moleTime">30</b></span><span>SCORE <b id="moleScore">0</b></span></div>
+      <div class="mole-board" id="moleBoard"></div>
+      <div class="game-hud"><button class="btn primary small" id="moleStart">Slap the green button</button><span class="muted" id="moleMsg">Best: <b id="moleBest">0</b></span></div>
+      <p class="muted" style="font-size:13px;margin:10px 0 0">In the headset: slap moles with a moving hand. Gold ones count 3. Pays 2 bananas a mole, up to 90.</p>
+    </div>
+    <div class="card reveal" id="strikerGame" data-search="high striker minigame bell bananas">
+      <div class="game-hud"><span>HIGH STRIKER</span><span>STRIKES <b id="strLeft">3</b></span><span>BELLS <b id="strBells">0</b></span></div>
+      <div class="striker"><div class="tower"><div class="bell" id="bell"></div><div class="puck" id="puck"></div></div>
+        <div><div class="power" id="power"><i id="powerNeedle" style="left:0"></i></div>
+          <p class="muted" style="font-size:14px">Hit STRIKE when the needle is past the dashed line to ring the bell.</p>
+          <button class="btn primary" id="strike">STRIKE</button> <button class="btn small" id="strReset">New go</button>
+          <p class="muted" style="font-size:13px" id="strMsg"></p></div></div>
+      <p class="muted" style="font-size:13px;margin:0">In the headset: slap the red pad DOWN as hard as you can, 3 strikes a go. 20 bananas per bell.</p>
+    </div>
+  </div>
+
+  <div class="card reveal spoiler" style="margin-top:14px" data-hidden="1" id="ticketBox" data-search="golden tickets locations prize bear">
+    <div style="display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center">
+      <h3 style="margin:0">The 10 golden tickets <span class="tag gold">SECRET</span></h3>
+      <button class="btn small" data-reveal="ticketBox">Reveal</button></div>
+    <div class="sp-body">
+      <p class="muted">Each new ticket pays <b style="color:var(--gold)">25 bananas</b>. Find all ten for the <b>PRIZE BEAR</b> and 500 more. In the game the ones you've found show faded, and here they turn green on the map.</p>
+      <div class="bar" style="margin:8px 0"><i id="ticketBar"></i></div>
+      <div id="ticketList"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ COSMETICS -->
+<section class="s" id="cosmetics" data-title="Cosmetics">
+  <div class="s-head reveal"><div><div class="num">08 // THE SHOP</div><h2>Every cosmetic</h2>
+    <p>Three slots: Head, Face and Body. Other players see only what you really own, because their games check with the server. Tap ♥ to add to your wishlist and see what it all costs.</p></div></div>
+  <div class="filters reveal">
+    <div class="seg" id="slotSeg"><button class="on" data-v="all">All</button><button data-v="Head">Head</button><button data-v="Face">Face</button><button data-v="Body">Body</button></div>
+    <div class="seg" id="kindSeg"><button class="on" data-v="all">Any</button><button data-v="BN">Bananas</button><button data-v="MS">Moonstones</button><button data-v="EW">Earned</button><button data-v="LV">Clearance</button><button data-v="season">Limited</button></div>
+    <select id="cosSort" aria-label="Sort"><option value="new">Newest first</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="az">A to Z</option></select>
+    <input type="search" id="cosQ" placeholder="Search cosmetics" aria-label="Search cosmetics">
+  </div>
+  <div class="cos-grid" id="cosGrid"></div>
+  <div class="wishbar" id="wishbar">
+    <span>WISHLIST: <b id="wishN">0</b> items · <b id="wishBN">0 🍌</b> · <b id="wishMS" style="color:var(--cyan)">0 💎</b></span>
+    <a class="btn small" href="#planner">Plan it →</a>
+  </div>
+
+  <div class="card reveal calc" id="planner" style="margin-top:20px" data-search="banana planner how long to afford days">
+    <h3>Banana planner</h3>
+    <p class="muted" style="margin:0">How many days until you can afford it? Tick what you'll do each day. These are rough maximums: the server caps you at 2,500 an hour.</p>
+    <label>Target (bananas) <input type="number" id="planTarget" value="2000" min="0" step="50" style="width:120px"></label>
+    <div id="planSources" class="grid g2" style="gap:6px"></div>
+    <div class="out" id="planOut">…</div>
+    <div class="muted" id="planNote" style="font-size:14px"></div>
+  </div>
+</section>
+
+<!-- ============================================================ LEVELS -->
+<section class="s" id="levels" data-title="Clearance levels and quests">
+  <div class="s-head reveal"><div><div class="num">09 // CLEARANCE</div><h2>Levels &amp; quests</h2>
+    <p>Every round earns XP toward your Clearance level, from 1 to 50. Drag the slider to see what each level takes and pays.</p></div></div>
+  <div class="grid g2">
+    <div class="card reveal calc" data-search="xp clearance level calculator rewards">
+      <div style="display:flex;align-items:flex-end;gap:16px;flex-wrap:wrap"><div class="lvl-big" id="lvlBig">10</div>
+        <div><div class="tag cyan">CLEARANCE LEVEL</div><div class="muted" id="lvlXp" style="margin-top:6px"></div></div></div>
+      <input type="range" id="lvl" min="1" max="50" value="10" aria-label="Clearance level">
+      <div class="grid g2" style="gap:8px">
+        <div><div class="muted" style="font-size:13px">Bananas from level-ups so far</div><div class="out" id="lvlBN" style="font-size:34px"></div></div>
+        <div><div class="muted" style="font-size:13px">Moonstones from level-ups so far</div><div class="out" id="lvlMS" style="font-size:34px;color:var(--cyan)"></div></div>
+      </div>
+      <div class="unlocks" id="unlocks"></div>
+    </div>
+    <div class="card reveal" data-search="quests daily weekly list">
+      <h3>Quests</h3>
+      <p class="muted" style="margin-top:0">The server picks 3 daily quests and 1 weekly for you. They pay bananas, a few Moonstones and XP the moment you finish. Find them on the terminal's QUESTS tab and the Dream Gate's left board. Some you might get:</p>
+      <div class="seg" id="questSeg" style="margin-bottom:10px"><button class="on" data-v="d">Daily</button><button data-v="w">Weekly</button></div>
+      <ul class="clean ticks" id="questList"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ SAFETY -->
+<section class="s" id="safety" data-title="Safety, mute and report">
+  <div class="s-head reveal"><div><div class="num">10 // SAFETY</div><h2>Mute, report, stay safe</h2>
+    <p>LIMINAL has open voice chat. If someone's ruining it, you can deal with it in seconds. Try the real terminal controls below: tap the keys.</p></div></div>
+  <div class="grid g2">
+    <div class="reveal" data-search="terminal apes tab mute report mic">
+      <div class="term" id="term" aria-live="polite"></div>
+      <div class="keys" id="keys"></div>
+    </div>
+    <div class="card reveal">
+      <h3>How it works</h3>
+      <ul class="clean ticks">
+        <li>On the terminal's <b>APES</b> tab, press <b>0–9</b> to pick a player (0 is you).</li>
+        <li><b>M</b> mutes or unmutes them. Mutes stick across rooms and restarts. On yourself, M turns your mic off and on.</li>
+        <li><b>R</b> reports them, then <b>1–4</b> picks why: harassment or hate, cheating, a bad name, or something else. Reporting harassment also mutes them.</li>
+        <li>You can also press the <b>Meta button</b> on your right controller and choose <b>Report Abuse</b>. It goes straight to Meta.</li>
+        <li>Names can't contain blocked words or formatting tricks, and they're 12 characters max.</li>
+        <li>When you open the Meta menu or take the headset off, your body hides, movement freezes and your mic stops sending.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ FAQ -->
+<section class="s" id="faq" data-title="FAQ">
+  <div class="s-head reveal"><div><div class="num">11 // FAQ</div><h2>Questions</h2></div></div>
+  <div class="reveal" id="faqList"></div>
+</section>
+
+<section class="s" id="community" data-title="Community and Discord">
+  <div class="discord-cta reveal">
+    <div class="eyebrow">Subjects only</div>
+    <h2>Join the Discord</h2>
+    <p class="muted" style="max-width:560px;margin:0 auto 20px">Patch notes the second they drop, bug reports, suggestions, clips, people to play with, and the team.</p>
+    <a class="btn discord" data-discord href="#community" id="discordBig">Join the LIMINAL Discord</a>
+    <p class="muted" id="discordSoon" style="font-size:13px;margin-top:12px"></p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p><a href="../home/">LIMINAL home</a> · <a href="../">Privacy policy</a> · <a href="mailto:forzacc19@outlook.com">Support</a></p>
+  <p>Covers LIMINAL early access up to Update 7, The Midnight Carnival. LIMINAL is in early access, so numbers can change. © 2026 SpooderProductions.</p>
+</footer>
+
+<div class="search-dlg" id="searchDlg" role="dialog" aria-modal="true" aria-label="Search the guide">
+  <div class="search-box"><input id="searchIn" type="search" placeholder="Search: zip line, Grinner, jester hat, tickets…" autocomplete="off"><ul id="searchOut"></ul></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+</body>
+</html>
